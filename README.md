@@ -1,25 +1,32 @@
 # Cowboy Screen
 
-**Aplicativo para Windows que personaliza o conteúdo de LCDs de water coolers compatíveis.** Monte seu painel com temas, imagens, GIFs, relógio e informações de CPU, GPU e memória.
+**Aplicativo para Windows que personaliza LCDs de water coolers compatíveis.** Crie temas, use imagens e GIFs, e organize relógio e informações de CPU, GPU e memória pelo editor visual.
 
-**[Baixar Cowboy-Screen-Setup.exe](https://github.com/goncalves252/cowboy-screen-releases/releases/latest/download/Cowboy-Screen-Setup.exe)**
+**[Baixar o instalador do Cowboy Screen](https://github.com/goncalves252/cowboy-screen-releases/releases/latest/download/Cowboy-Screen-Setup.exe)**
 
-Se já estiver usando uma versão anterior, use **Sair** no ícone da bandeja e execute o instalador. Abra **Cowboy Screen** no menu Iniciar. Seus temas e preferências ficam na sua conta do Windows.
+O Setup 1.2.0 pede autorização administrativa uma vez para instalar o serviço de temperatura da CPU. Depois, o app lê a temperatura sem elevação. Temas e preferências existentes são preservados. Para atualizar depois, use **Configurações → Atualizações**.
 
-Para atualizar, abra **Configurações → Atualizações**. O aplicativo verifica a assinatura da release e preserva seus dados durante o reinício. O ZIP e o JSON assinado que acompanham o instalador também permitem atualizar offline pelo aplicativo.
-
-## O que você pode personalizar
+## Personalização
 
 - Temas, cores, imagens e GIFs.
 - Informações do computador, relógio e textos livres.
 - Posição e tamanho dos itens pelo editor com mouse.
 - Funcionamento em segundo plano e início com o Windows.
 
-## Compatibilidade
+## Compatibilidade LCD
 
-A versão atual foi validada no **Jungle Leopard Pro Flow 360**, com controlador **TXW818 e tela 960 × 480**. A compatibilidade com outros water coolers depende do controlador e do protocolo USB; modelos de uma mesma marca podem usar sistemas diferentes.
+A lista distingue o que foi validado fisicamente do que tem apenas implementação experimental. Os perfis experimentais ainda não foram testados em cada painel físico.
 
-O suporte a novas famílias está sendo ampliado. Cada versão informa quais modelos estão validados, quais são experimentais e quais ainda não são suportados.
-Este repositório contém apenas os downloads e esta documentação. O código-fonte próprio fica em repositório privado. Para instalar, use o instalador acima; os arquivos “Source code” que o GitHub gera automaticamente contêm apenas esta documentação.
+| Perfil ou modelo | Estado |
+| --- | --- |
+| Jungle Leopard Pro Flow 360, TXW818, 960 × 480 | Validado |
+| Lovi.Cool TXM818, 480 × 320 | Experimental |
+| LovingCool TXW818-ST7701S, 480 × 480 | Experimental |
+| Hongtai TXW818-ST7716, 360 × 360 | Experimental |
+| Turing/UsbMonitor A, XuanFang B/Flagship, Turing C e Kipye D | Experimental; escolha manual do perfil e da porta na primeira conexão |
 
-Os avisos e as licenças dos componentes de terceiros acompanham a instalação.
+A compatibilidade depende do controlador e do protocolo USB; modelos da mesma marca podem usar sistemas diferentes. A e B podem compartilhar identificadores USB, por isso não são detectados automaticamente. A reconexão automática dos perfis A/B/C exige identidade serial única e handshake válido. O perfil D permanece manual.
+
+## Código e downloads
+
+Este repositório público contém o instalador, os pacotes de atualização e esta documentação. O código-fonte próprio fica em repositório privado; os arquivos “Source code” que o GitHub gera automaticamente a partir deste repositório contêm apenas esta documentação. O instalador inclui os avisos e as licenças dos componentes de terceiros.
