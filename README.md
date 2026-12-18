@@ -1,32 +1,25 @@
 # Cowboy Screen
 
-**Aplicativo para Windows que personaliza LCDs de water coolers compatíveis.** Crie temas, use imagens e GIFs, e organize relógio e informações de CPU, GPU e memória pelo editor visual.
+Aplicativo para personalizar LCDs compatíveis no Windows 10 e 11 x64.
 
-**[Baixar o instalador do Cowboy Screen](https://github.com/goncalves252/cowboy-screen-releases/releases/latest/download/Cowboy-Screen-Setup.exe)**
+**[Baixar Cowboy-Screen-Setup.exe](https://github.com/goncalves252/cowboy-screen-releases/releases/latest/download/Cowboy-Screen-Setup.exe)**
 
-O Setup 1.2.0 pede autorização administrativa uma vez para instalar o serviço de temperatura da CPU. Depois, o app lê a temperatura sem elevação. Temas e preferências existentes são preservados. Para atualizar depois, use **Configurações → Atualizações**.
+Encerre a versão anterior com **Sair** na bandeja e execute o instalador. Autorize o Setup para instalar o sensor de CPU. Depois, abra **Cowboy Screen (instalado)** no menu Iniciar. Temas e preferências ficam na sua conta. A leitura independente de temperatura requer o PawnIO oficial assinado e uma CPU compatível.
 
-## Personalização
+## Compatibilidade
 
-- Temas, cores, imagens e GIFs.
-- Informações do computador, relógio e textos livres.
-- Posição e tamanho dos itens pelo editor com mouse.
-- Funcionamento em segundo plano e início com o Windows.
+- **LCD TXW818, 960 × 480:** conexão automática validada no Jungle Leopard Pro Flow 360.
+- **LCD TXW818, 480 × 320, 480 × 480 e 360 × 360:** variantes experimentais identificadas pela resposta do painel.
+- **Turing Smart Screen, revisões A, B, C e D:** suporte experimental verificado por simulação. Selecione família e porta em **Saída do LCD**; a revisão C também requer o tamanho do painel.
 
-## Compatibilidade LCD
+### RGB nesta versão
 
-A lista distingue o que foi validado fisicamente do que tem apenas implementação experimental. Os perfis experimentais ainda não foram testados em cada painel físico.
+- **Corsair:** controle da memória depende de instalação local do iCUE e de seu SDK. O SDK/DLL da Corsair não é redistribuído com o Cowboy Screen.
+- **GeForce RTX 4080:** o controle só é possível se a NVAPI confirmar zonas RGB compatíveis para a placa. O modelo da GPU, sozinho, não garante zonas controláveis.
+- **ASRock, Razer, JBL e TXW818:** identificados quando disponíveis, mas sem controle RGB nesta versão.
 
-| Perfil ou modelo | Estado |
-| --- | --- |
-| Jungle Leopard Pro Flow 360, TXW818, 960 × 480 | Validado |
-| Lovi.Cool TXM818, 480 × 320 | Experimental |
-| LovingCool TXW818-ST7701S, 480 × 480 | Experimental |
-| Hongtai TXW818-ST7716, 360 × 360 | Experimental |
-| Turing/UsbMonitor A, XuanFang B/Flagship, Turing C e Kipye D | Experimental; escolha manual do perfil e da porta na primeira conexão |
+O suporte RGB é limitado aos casos descritos acima; não há suporte universal a dispositivos RGB.
 
-A compatibilidade depende do controlador e do protocolo USB; modelos da mesma marca podem usar sistemas diferentes. A e B podem compartilhar identificadores USB, por isso não são detectados automaticamente. A reconexão automática dos perfis A/B/C exige identidade serial única e handshake válido. O perfil D permanece manual.
+## Atualizações
 
-## Código e downloads
-
-Este repositório público contém o instalador, os pacotes de atualização e esta documentação. O código-fonte próprio fica em repositório privado; os arquivos “Source code” que o GitHub gera automaticamente a partir deste repositório contêm apenas esta documentação. O instalador inclui os avisos e as licenças dos componentes de terceiros.
+Em **Configurações → Atualizações**, verifique e instale releases assinadas. O aplicativo preserva os dados durante o reinício e pede confirmação antes de instalar. Para atualização offline, use o ZIP e o JSON assinado da mesma release quando compatíveis com o runtime instalado.
