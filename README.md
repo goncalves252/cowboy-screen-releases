@@ -12,14 +12,16 @@ Encerre a versão anterior com **Sair** na bandeja e execute o instalador. Autor
 - **LCD TXW818, 480 × 320, 480 × 480 e 360 × 360:** variantes experimentais identificadas pela resposta do painel.
 - **Turing Smart Screen, revisões A, B, C e D:** suporte experimental verificado por simulação. Selecione família e porta em **Saída do LCD**; a revisão C também requer o tamanho do painel.
 
-### RGB nesta versão
+### RGB na versão 1.4.0
 
-- **Corsair:** controle da memória depende de instalação local do iCUE e de seu SDK. O SDK/DLL da Corsair não é redistribuído com o Cowboy Screen.
-- **GeForce RTX 4080:** o controle só é possível se a NVAPI confirmar zonas RGB compatíveis para a placa. O modelo da GPU, sozinho, não garante zonas controláveis.
-- **ASRock, Razer, JBL e TXW818:** identificados quando disponíveis, mas sem controle RGB nesta versão.
+- **Editor:** efeitos predefinidos com prévia local antes de aplicar.
+- **Corsair/iCUE:** controla somente zonas confirmadas pelo SDK local; requer iCUE e suas dependências, que não são redistribuídas.
+- **GeForce/NVAPI:** controla somente zonas RGB confirmadas pela NVAPI; o modelo da GPU sozinho não garante controle.
+- **Razer:** os modelos reconhecidos são identificados, mas não há controle nesta versão.
+- **JBL, ASRock e TXW818:** somente inventário, sem controle RGB.
 
 O suporte RGB é limitado aos casos descritos acima; não há suporte universal a dispositivos RGB.
 
 ## Atualizações
 
-Em **Configurações → Atualizações**, verifique e instale releases assinadas. O aplicativo preserva os dados durante o reinício e pede confirmação antes de instalar. Para atualização offline, use o ZIP e o JSON assinado da mesma release quando compatíveis com o runtime instalado.
+Em **Configurações → Atualizações**, verifique releases assinadas. Toda instalação exige confirmação explícita do usuário. O aplicativo preserva os dados durante o reinício. Para atualização offline, use o ZIP e o JSON assinado da mesma release quando compatíveis com o runtime instalado.
