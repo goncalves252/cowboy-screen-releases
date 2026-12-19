@@ -1,6 +1,6 @@
 # Cowboy Screen
 
-**Versão documentada 1.4.1** · O aplicativo só instala atualizações após sua confirmação.
+**Versão documentada 1.4.4** · O aplicativo só instala atualizações após sua confirmação.
 
 Aplicativo para personalizar LCDs compatíveis no Windows 10 e 11 x64.
 
@@ -14,17 +14,21 @@ Encerre a versão anterior com **Sair** na bandeja e execute o instalador. Autor
 - **LCD TXW818, 480 × 320, 480 × 480 e 360 × 360:** variantes experimentais identificadas pela resposta do painel.
 - **Turing Smart Screen, revisões A, B, C e D:** suporte experimental verificado por simulação. Selecione família e porta em **Saída do LCD**; a revisão C também requer o tamanho do painel.
 
-### Editor RGB na versão 1.4.1
+### Editor RGB na versão 1.4.4
 
-A nova aba RGB traz uma prévia ampla, controles laterais de efeito, cor, velocidade e brilho e uma grade de cartões com o estado de cada dispositivo. Escolha um dispositivo e clique em **Verificar**. O cartão destaca a seleção ou explica por que o controle está indisponível. A prévia é local. Só **Aplicar** envia o efeito à zona selecionada.
+Escolha uma animação na biblioteca de **Efeito** e ajuste as cores, a velocidade e o brilho. Em **Layout**, arraste os dispositivos para posicioná-los na onda. **Trocar imagem** salva uma miniatura da sua foto no perfil local.
+
+**Verificar todos** consulta as conexões sem enviar cores. **Aplicar a todos** verifica novamente e sincroniza as zonas compatíveis. Para controlar apenas uma zona, abra o cartão, use **Verificar** e clique em **Aplicar**. Confira nos cartões as falhas e os destinos ignorados. Um comando aceito pela API não garante que os LEDs mudaram.
 
 - **Razer BlackWidow Chroma V2 e DeathAdder Elite** exigem o Synapse aberto e o Chroma Apps ativo. O controle pelo Chroma SDK foi validado em simulação. O teste em hardware real ainda está pendente.
-- **Memória Corsair** depende do iCUE, de módulos com LEDs reconhecidos pelo SDK e da DLL oficial `iCUESDK.x64_2019.dll`. Essa DLL não foi localizada na máquina de teste e não acompanha o aplicativo.
+- **Memória Corsair** exige iCUE aberto, acesso de terceiros autorizado e módulos com LEDs reconhecidos pelo SDK. Instale o SDK oficial iCUE 4 x64. A DLL `iCUESDK.x64_2019.dll` não acompanha o aplicativo.
 - **GeForce RTX 4080** só permite controle se a NVAPI informar uma zona compatível em modo manual.
-- **JBL Quantum910 Wireless, ASRock X870 Riptide WiFi e TXW818** são identificados sem controle RGB. Isso não afeta o uso do LCD.
+- **JBL Quantum910 Wireless, HyperX QuadCast S, ASRock X870 Riptide WiFi e TXW818** são identificados sem controle RGB. Isso não afeta o uso do LCD.
 
-Nos cartões Razer, **Identificado** indica que o Windows reconheceu o modelo. **Verificado** indica que o SDK local está disponível. **Controlável** aparece quando o Chroma reconhece uma única unidade do modelo e aceita o comando. **Parar** interrompe a animação e a última cor pode permanecer.
+Nos cartões Razer, **Identificado** indica que o Windows reconheceu o modelo. **Verificado** exige que o Chroma confirme uma única unidade conectada. **Parar** interrompe a animação e a última cor pode permanecer. Se outro programa de iluminação estiver controlando os mesmos dispositivos, pause-o e tente novamente.
 
 ## Atualizações
+
+Se o GitHub não responder em 20 segundos durante a busca, a tela libera **Verificar online** para uma nova tentativa. A consulta ocorre em segundo plano.
 
 Em **Configurações → Atualizações**, verifique releases assinadas. Toda instalação de atualização pede confirmação explícita do usuário. O aplicativo preserva os dados durante o reinício. Para atualização offline, use o ZIP e o JSON assinado da mesma release quando compatíveis com o runtime instalado.
