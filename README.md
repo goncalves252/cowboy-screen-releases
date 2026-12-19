@@ -1,6 +1,6 @@
 # Cowboy Screen
 
-**Versão documentada 1.4.5** · O aplicativo só instala atualizações após sua confirmação.
+**Versão documentada 1.4.7** · O aplicativo só instala atualizações após sua confirmação.
 
 Aplicativo para personalizar LCDs compatíveis no Windows 10 e 11 x64.
 
@@ -14,18 +14,18 @@ Encerre a versão anterior com **Sair** na bandeja e execute o instalador. Autor
 - **LCD TXW818, 480 × 320, 480 × 480 e 360 × 360:** variantes experimentais identificadas pela resposta do painel.
 - **Turing Smart Screen, revisões A, B, C e D:** suporte experimental verificado por simulação. Selecione família e porta em **Saída do LCD**; a revisão C também requer o tamanho do painel.
 
-### Editor RGB na versão 1.4.5
+### Editor RGB na versão 1.4.7
 
-Escolha uma animação na biblioteca de **Efeito** e ajuste as cores, a velocidade e o brilho. Em **Layout**, arraste os dispositivos para posicioná-los na onda. Ao abrir RGB, o app busca as fotos nos sites dos fabricantes para os dois Razer, o QuadCast S e o kit Corsair CMP32GX5M2B6000Z30. O cartão mostra a fonte. A miniatura fica no perfil local. Sem correspondência ou conexão, aparece uma ilustração. **Trocar imagem** dá prioridade à sua foto.
+Escolha uma animação na biblioteca de **Efeito** e ajuste as cores, a velocidade e o brilho. Em **Layout**, arraste os dispositivos para posicioná-los na onda. Ao abrir RGB, o app busca as fotos nos sites dos fabricantes para os dois Razer, QuadCast S, ASRock X870 Riptide WiFi, JBL Quantum910 Wireless e Corsair CMP32GX5M2B6000Z30. A foto aparece nos cartões, no Layout e na prévia individual. Arraste a própria foto no Layout. A faixa colorida simula o efeito e o cartão mostra a fonte. A miniatura fica no perfil local. Sem correspondência ou conexão, aparece uma ilustração. **Trocar imagem** dá prioridade à sua foto.
 
 **Verificar todos** consulta as conexões sem enviar cores. **Aplicar a todos** verifica novamente e sincroniza as zonas compatíveis. Para controlar apenas uma zona, abra o cartão, use **Verificar** e clique em **Aplicar**. Confira nos cartões as falhas e os destinos ignorados. Um comando aceito pela API não garante que os LEDs mudaram.
 
-- **Razer BlackWidow Chroma V2 e DeathAdder Elite** exigem o Synapse aberto e o Chroma Apps ativo. O app exige um único dispositivo USB do modelo e bloqueia o envio se houver outro Razer desconhecido. **Aplicar** só indica sucesso após o Chroma aceitar o efeito por categoria.
-- **Memória Corsair** exige iCUE aberto, acesso de terceiros autorizado e módulos com LEDs reconhecidos pelo SDK. Instale o SDK oficial iCUE 4 x64. A DLL `iCUESDK.x64_2019.dll` não acompanha o aplicativo.
+- **Razer BlackWidow Chroma V2 e DeathAdder Elite** têm controle experimental via HID do Windows, sem Synapse, iCUE ou outro aplicativo RGB. Conecte uma unidade por modelo. O teste local confirmou a resposta ao comando de cor e o retorno ao modo normal. A mudança física dos LEDs não foi verificada visualmente. Use **Parar** nas animações ou **Liberar HID** após cor fixa.
+- **Memória Corsair Dominator Titanium** aparece sem controle. Falta um protocolo direto validado. O editor não acessa SMBus.
 - **GeForce RTX 4080** só permite controle se a NVAPI informar uma zona compatível em modo manual.
 - **JBL Quantum910 Wireless, HyperX QuadCast S, ASRock X870 Riptide WiFi e TXW818** são identificados sem controle RGB. Isso não afeta o uso do LCD.
 
-Nos cartões Razer, **Identificado** indica que o Windows reconheceu o modelo. **Verificado** indica que o USB foi confirmado. Se a consulta do modelo retornar 50, o app testa a saída por categoria ao aplicar. O código 5 indica acesso negado. Confira as permissões e a prioridade em Chroma Apps. **Parar** libera o Chroma ao interromper a animação. Para cor fixa, use **Liberar Chroma**. Se outro programa de iluminação estiver controlando os mesmos dispositivos, pause-o e tente novamente.
+O aplicativo não instala drivers RGB nem fecha outros programas. Com o dispositivo ocupado ou incompatível, o cartão mostra a falha. Na RTX 4080 e nos LCDs TXW818 a edição comercial exata não é comprovada pelos identificadores. Nesses casos, use **Trocar imagem**.
 
 ## Atualizações
 
